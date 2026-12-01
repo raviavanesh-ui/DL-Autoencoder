@@ -33,7 +33,7 @@ Repeat through multiple epochs for better denoising performance.
 
 ## PROGRAM
 
-### Name: AVANESH>R
+### Name: AVANESH.R
 
 ### Register Number: 212225240018
 
